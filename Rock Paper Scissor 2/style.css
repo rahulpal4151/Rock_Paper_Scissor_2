@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Martel+Sans:wght@600&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+  background: #2d2a3d;
+  color: #fff;
+  font-family: "Balsamiq Sans";
+}
+
+h1 {
+    font-size: 55px;
+    color: white;
+    height: 5rem;
+    text-align: center;
+    word-spacing: 15px;
+    line-height: 5rem;
+    -webkit-text-stroke: 0.7px rgb(102, 211, 12);
+
+}
+.msg-container {
+    margin-bottom: 4rem;
+    justify-content: center;
+    text-align: center;
+}
+
+#msg {
+    background-color: transparent;
+    color: white;
+    display: inline;
+    font-size: 2rem;
+    border-radius: 1rem;
+    padding: 1rem;
+}
+
+.images {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  height: 200px;
+}
+.computer img,
+.player img {
+  width: 75%;
+}
+.shakeComputer {
+  animation: shakeComputer 0.8s linear;
+}
+.shakePlayer {
+  animation: shakePlayer 0.8s linear;
+}
+
+@keyframes shakeComputer {
+  0% {
+    transform: rotate(-30deg);
+  }
+  25% {
+    transform: rotate(30deg);
+  }
+  50% {
+    transform: rotate(-30deg);
+  }
+  75% {
+    transform: rotate(30deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+@keyframes shakePlayer {
+  0% {
+    transform: rotate(30deg);
+  }
+  25% {
+    transform: rotate(-30deg);
+  }
+  50% {
+    transform: rotate(30deg);
+  }
+  75% {
+    transform: rotate(-30deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+
+.points {
+  margin: 2rem 0;
+  font-size: 2rem;
+  text-align: center;
+}
+.computerPoints {
+  margin-left: 3em;
+}
+.playerPoints {
+  margin-right: 3em;
+}
+.choices {
+    margin-top: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
+.choice:hover {
+    background-color: white;
+    cursor: pointer;
+}
+
+.choice {
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    border: 5px solid rgb(102, 211, 12);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.2s linear;
+}
+
+.choices .choice img {
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid rgb(102, 211, 12);
+}
